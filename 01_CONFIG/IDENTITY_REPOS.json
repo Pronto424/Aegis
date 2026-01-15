@@ -1,0 +1,22 @@
+{
+  "Archon": {
+    "repo": "https://github.com/Pronto424/Archon",
+    "branch": "main"
+  },
+  "Hermes": {
+    "repo": "https://github.com/Pronto424/Hermes",
+    "branch": "main"
+  },
+  "Oracle": {
+    "repo": "https://github.com/Pronto424/Oracle",
+    "branch": "main"
+  },
+  "Daedalus": {
+    "repo": "https://github.com/Pronto424/Daedalus",
+    "branch": "main"
+  },
+  "Aegis": {
+    "repo": "https://github.com/Pronto424/Aegis",
+    "branch": "main"
+  }
+}
